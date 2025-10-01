@@ -1,4 +1,4 @@
-# ADR: Chat Solution – XMPP vs Matrix
+# Chat Solution – XMPP vs Matrix
 
 ## Status
 Proposed
