@@ -61,6 +61,7 @@ We're comparing three possible solutions:
   - *Reference:* [Authentik Mattermost Integration Guide](https://integrations.goauthentik.io/chat-communication-collaboration/mattermost-team-edition/)
 - **Mattermost** → Modern, feature-rich chat server.
 - **Mattermost Clients** → Official mobile and desktop clients.
+- **[Matterbridge](https://github.com/42wim/matterbridge)** → To integrate with Whatsapp
 
 **Configuration Note**
 If **Authentik** is deployed as `auth.gs.nethserver.net`, the following argument must be added to the `mattermost.service` (Mattermost pod service) to ensure the pod can resolve the host:
