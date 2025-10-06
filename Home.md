@@ -25,6 +25,9 @@ We're comparing three possible solutions:
 - **Complex Networking**: Well-known port dependency; multiple instances require non-standard ports and complex DNS SRV records.
 - File transfer issues and limited integration with **Acrobits**.
 
+**Extra**
+- ejabberd has oauth2 support: https://docs.ejabberd.im/developer/ejabberd-api/oauth/
+
 ***
 
 ### Option 2 – Matrix (Modern/Decentralized)
