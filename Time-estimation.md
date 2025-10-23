@@ -33,6 +33,12 @@ Chat UI implementation for NethVoice CTI can be done in two ways:
 
 **Note**: Design time estimates add approximately 20% to implementation time.
 
+### Javascript libraries
+
+- Full XMPP client: https://conversejs.org/
+- Matrix: https://github.com/matrix-org/matrix-js-sdk
+- Strophe XMPP: https://github.com/strophe/strophejs
+
 ---
 
 ## XMPP Backend (ejabberd)
