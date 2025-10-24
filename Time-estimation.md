@@ -25,15 +25,12 @@ Chat UI implementation for NethVoice CTI can be done in two ways:
 
 ### 2. Advanced UI
 
-- **Minimal features** (send/receive text messages, view online/offline status, message notifications): ~240 hours
-- **Chat rooms, groups, channels management**: ~160 hours
-- **Emoji support**: ~40 hours
-- **File attachment management**: ~80 hours
+- **Minimal features** (send/receive text messages, view online/offline status, message notifications, emojii): ~468 hours
+- **Chat rooms, groups, channels management**: ~104 hours
+- **File attachment management**: ~104 hours
 - **Nethlink integration** (show online/offline status and send messages directly from Nethlink): ~80 hours
 
-**Subtotal**: 600 hours + 20% design = 720 hours (~9 weeks)
-
-**Note**: Design time estimates add approximately 20% to implementation time.
+**Subtotal**: 756 hours + 20% design = 907 hours (~23 weeks)
 
 ### Javascript libraries
 
@@ -171,14 +168,14 @@ Implementation depends on chosen backend.
 
 | Engine | Estimated Time | Duration |
 |--------|----------------|----------|
-| Mattermost Complete | 720 hours | ~9 weeks |
-| Matrix Complete | 840 hours | ~11 weeks |
-| XMPP Complete | 990 hours | ~13 weeks |
+| Mattermost Complete | 912 hours | ~23 weeks |
+| Matrix Complete | 978 hours | ~24 weeks |
+| XMPP Complete | 1566 hours | ~40 weeks |
 
 ### With Advanced UI
 
 | Engine | Estimated Time | Duration |
 |--------|----------------|----------|
-| Mattermost Complete | 1,040 hours | ~13 weeks |
-| Matrix Complete | 1,160 hours | ~15 weeks |
-| XMPP Complete | 1,310 hours | ~17 weeks |
+| Mattermost Complete | 1243 hours | ~21 weeks |
+| Matrix Complete | 1327 hours | ~33 weeks |
+| XMPP Complete |  1517 hours | ~38 weeks |
