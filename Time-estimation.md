@@ -12,14 +12,16 @@ Cost evaluation for:
 
 Chat UI implementation for NethVoice CTI can be done in two ways:
 
+- Basic UI (CTI only)
+- Advanced UI (chat-island)
+
 ### 1. Basic UI (CTI Only Integration)
 
-- **Minimal features** (send/receive text messages, view online/offline status, message notifications): ~120 hours
+- **Minimal features** (send/receive text messages, view online/offline status, message notifications, writing notification, emojii): ~360 hours
 - **Chat rooms, groups, channels management**: ~80 hours
-- **Emoji support**: ~40 hours
 - **File attachment management**: ~80 hours
 
-**Subtotal**: 320 hours + 20% design = 384 hours (~5 weeks)
+**Subtotal**: 480 hours + 20% design = 576 hours (~14 weeks)
 
 ### 2. Advanced UI
 
@@ -101,6 +103,7 @@ Regardless of backend choice, implement a proxy server that communicates with th
 - [Send Message](https://doc.acrobits.net/api/client/send_message.html): Send messages from app to chat backend
 - [Fetch Messages (Modern API)](https://doc.acrobits.net/api/client/fetch_messages_modern.html): Retrieve messages from chat backend to app
 - [Push Token Reporter](https://doc.acrobits.net/api/client/push_token_reporter.html#push-token-reporter-webservice): Save push notification tokens sent by app for later use
+- Mapping between number and chat identifier (see https://doc.acrobits.net/api/client/send_message.html#sms-to)
 
 ### Problem 2: Sending Push Notifications from Chat Backend to Acrobits App
 
