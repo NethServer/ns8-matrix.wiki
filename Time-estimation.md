@@ -170,7 +170,7 @@ Implementation depends on chosen backend.
 |--------|----------------|----------|
 | Mattermost Complete | 912 hours | ~23 weeks |
 | Matrix Complete | 978 hours | ~24 weeks |
-| XMPP Complete | 1566 hours | ~40 weeks |
+| XMPP Complete | 1186 hours | ~30 weeks |
 
 ### With Advanced UI
 
