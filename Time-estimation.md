@@ -176,6 +176,6 @@ Implementation depends on chosen backend.
 
 | Engine | Estimated Time | Duration |
 |--------|----------------|----------|
-| Mattermost Complete | 1243 hours | ~21 weeks |
+| Mattermost Complete | 1243 hours | ~31 weeks |
 | Matrix Complete | 1327 hours | ~33 weeks |
 | XMPP Complete |  1517 hours | ~38 weeks |
